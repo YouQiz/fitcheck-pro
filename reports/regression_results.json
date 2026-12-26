@@ -1,0 +1,186 @@
+{
+  "timestamp": "2026-12-26T06:14:04.133Z",
+  "browserName": "Microsoft Edge (Chromium)",
+  "targetUrl": "http://127.0.0.1:4173",
+  "consoleErrors": [],
+  "pageErrors": [],
+  "privacyAudit": {
+    "totalRequests": 17,
+    "externalRequests": []
+  },
+  "modelAudit": {
+    "ready": true,
+    "loading": false,
+    "delegate": "GPU",
+    "error": null,
+    "modelBytes": 5777746,
+    "loadMs": 407
+  },
+  "exerciseMatrix": [
+    {
+      "id": "squat",
+      "name": "深蹲",
+      "kind": "rep",
+      "goodMetric": "74.2°",
+      "badMetric": "118.9°",
+      "badFailIds": [
+        "squat_depth"
+      ],
+      "totalReps": 3,
+      "standardReps": 2,
+      "holdSec": 0,
+      "standardHoldSec": 0,
+      "jitter": "0.23°",
+      "radarOverall": 86,
+      "topTag": "下蹲不够深",
+      "passed": true
+    },
+    {
+      "id": "deadlift",
+      "name": "硬拉",
+      "kind": "rep",
+      "goodMetric": "86.8°",
+      "badMetric": "58.7°",
+      "badFailIds": [
+        "deadlift_back"
+      ],
+      "totalReps": 3,
+      "standardReps": 2,
+      "holdSec": 0,
+      "standardHoldSec": 0,
+      "jitter": "0.21°",
+      "radarOverall": 90,
+      "topTag": "背部过低/疑似弓背",
+      "passed": true
+    },
+    {
+      "id": "pushup",
+      "name": "俯卧撑",
+      "kind": "rep",
+      "goodMetric": "63.0°",
+      "badMetric": "115.6°",
+      "badFailIds": [
+        "pushup_depth",
+        "pushup_core"
+      ],
+      "totalReps": 3,
+      "standardReps": 2,
+      "holdSec": 0,
+      "standardHoldSec": 0,
+      "jitter": "0.54°",
+      "radarOverall": 84,
+      "topTag": "下放深度不足",
+      "passed": true
+    },
+    {
+      "id": "plank",
+      "name": "平板支撑",
+      "kind": "hold",
+      "goodMetric": "0.01",
+      "badMetric": "0.20",
+      "badFailIds": [
+        "plank_offset"
+      ],
+      "totalReps": 0,
+      "standardReps": 0,
+      "holdSec": 6,
+      "standardHoldSec": 4.1,
+      "jitter": "0.00",
+      "radarOverall": 88,
+      "topTag": "平板塌腰/撅臀",
+      "passed": true
+    },
+    {
+      "id": "glute_bridge",
+      "name": "臀桥",
+      "kind": "rep",
+      "goodMetric": "174.1°",
+      "badMetric": "156.9°",
+      "badFailIds": [
+        "bridge_extension"
+      ],
+      "totalReps": 3,
+      "standardReps": 2,
+      "holdSec": 0,
+      "standardHoldSec": 0,
+      "jitter": "0.14°",
+      "radarOverall": 86,
+      "topTag": "顶髋高度不足",
+      "passed": true
+    },
+    {
+      "id": "lunge",
+      "name": "弓步蹲",
+      "kind": "rep",
+      "goodMetric": "90.0°",
+      "badMetric": "142.5°",
+      "badFailIds": [
+        "lunge_front_depth",
+        "lunge_back_depth"
+      ],
+      "totalReps": 3,
+      "standardReps": 2,
+      "holdSec": 0,
+      "standardHoldSec": 0,
+      "jitter": "0.18°",
+      "radarOverall": 85,
+      "topTag": "弓步下蹲不够深",
+      "passed": true
+    },
+    {
+      "id": "jumping_jack",
+      "name": "开合跳",
+      "kind": "rep",
+      "goodMetric": "1.88",
+      "badMetric": "1.12",
+      "badFailIds": [
+        "jj_legs",
+        "jj_arms"
+      ],
+      "totalReps": 3,
+      "standardReps": 2,
+      "holdSec": 0,
+      "standardHoldSec": 0,
+      "jitter": "0.00",
+      "radarOverall": 86,
+      "topTag": "开脚幅度偏小",
+      "passed": true
+    },
+    {
+      "id": "crunch",
+      "name": "卷腹",
+      "kind": "rep",
+      "goodMetric": "43.3°",
+      "badMetric": "22.2°",
+      "badFailIds": [
+        "crunch_lift",
+        "crunch_feet"
+      ],
+      "totalReps": 3,
+      "standardReps": 2,
+      "holdSec": 0,
+      "standardHoldSec": 0,
+      "jitter": "0.09°",
+      "radarOverall": 84,
+      "topTag": "肩部卷起不足",
+      "passed": true
+    }
+  ],
+  "nutritionLinkage": {
+    "passed": true,
+    "carbBoostPercent": 8,
+    "targetCalories": 2595
+  },
+  "exportAudit": {
+    "passed": true,
+    "filename": "FitCheck-Pro-crunch-1798265697923.png",
+    "bytes": 263572
+  },
+  "mobileAudit": {
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "headerHeight": 62,
+    "passed": true
+  },
+  "realSamples": []
+}

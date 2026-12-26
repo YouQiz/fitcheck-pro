@@ -1,0 +1,40 @@
+{
+  "version": "1.0",
+  "description": "FitCheck Pro 真实照片与视频批量回归样本清单。将实拍素材放入 samples/photos/<动作id>/ 或 samples/videos/<动作id>/ 后，既可在此文件精确登记标注，也可直接按命名规范（*_good_* / *_bad_* / *_occluded_*）自动发现跑测。",
+  "namingConvention": {
+    "good": "文件名包含 _good_ 或 _pass_ 表示预期标准达标（0 fail）",
+    "bad": "文件名包含 _bad_ 或 _fail_ 表示预期触发标红纠偏（>=1 fail）",
+    "occluded": "文件名包含 _occluded_ 或 _half_ 表示预期触发遮挡/半身质量门禁冻结（frozen=true）"
+  },
+  "samples": [
+    {
+      "id": "example_squat_good_01",
+      "exerciseId": "squat",
+      "mediaType": "photo",
+      "path": "photos/squat/squat_good_01.jpg",
+      "expectedVerdict": "pass",
+      "note": "示例条目：放入真实照片后自动参与统计（文件不存在时自动跳过并在报告中标注待补充）",
+      "optionalExample": true
+    },
+    {
+      "id": "example_plank_bad_01",
+      "exerciseId": "plank",
+      "mediaType": "photo",
+      "path": "photos/plank/plank_bad_sag_01.jpg",
+      "expectedVerdict": "fail",
+      "expectedFailChecks": ["plank_offset"],
+      "note": "示例条目：侧面塌腰平板支撑样本",
+      "optionalExample": true
+    },
+    {
+      "id": "example_squat_video_01",
+      "exerciseId": "squat",
+      "mediaType": "video",
+      "path": "videos/squat/squat_3reps_01.mp4",
+      "expectedVerdict": "pass",
+      "expectedMinReps": 3,
+      "note": "示例条目：连续 3 次深蹲侧面短视频",
+      "optionalExample": true
+    }
+  ]
+}
